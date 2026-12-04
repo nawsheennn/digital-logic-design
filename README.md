@@ -2,7 +2,7 @@
 
 This repository contains the circuit simulations designed for the lab tasks and end-of-term project of CSE231: Digital Logic Design.
 
-Required a working knowledge of:
+This involved learning and implementing the following:
 - Logic gates
 - Boolean algebra
 - Minimization techniques
